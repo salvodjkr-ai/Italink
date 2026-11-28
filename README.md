@@ -66,9 +66,3 @@ In entrambi i casi vedi l'anteprima delle righe cambiate prima di applicare. Una
 
 ---
 *by Salvo IU3XKB*
-
-per raspberry
-https://drive.google.com/file/d/1rdNjKGdJFBUqMHPG1d5hawhATDoJORvr/view?usp=sharing
-
-per orange
-https://drive.google.com/file/d/1z1I9E3Ez9GKEgE-AdZyqiZ0Z5Q4fhbgX/view?usp=sharing
