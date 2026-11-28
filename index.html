@@ -1,0 +1,104 @@
+<title>ItaLink Download</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap">
+<style>
+/* Layout: una colonna stretta, intestazione, due schede di download affiancate, istruzioni numerate (sequenza vera) */
+:root{
+  --bg:#f3f6f4; --card:#ffffff; --fg:#14211c; --mute:#5a6b63; --line:#d5dfd9;
+  --acc:#13805a; --accink:#ffffff; --code:#e8efeb;
+  --f-head:'Space Grotesk',system-ui,sans-serif; --f-body:'Inter',system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0e1512; --card:#16201b; --fg:#e6efe9; --mute:#93a59b; --line:#27362f;
+  --acc:#4cc99b; --accink:#06241a; --code:#1c2923; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0e1512; --card:#16201b; --fg:#e6efe9; --mute:#93a59b; --line:#27362f;
+  --acc:#4cc99b; --accink:#06241a; --code:#1c2923; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font:16px/1.6 var(--f-body);
+  padding-block:40px 64px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+main{max-width:860px;margin:0 auto}
+h1,h2,h3{font-family:var(--f-head);line-height:1.2;text-wrap:balance;margin:0}
+h1{font-size:clamp(2rem,6vw,3rem);font-weight:700;letter-spacing:-.02em}
+h1 span{color:var(--acc)}
+.lead{font-size:1.1rem;color:var(--mute);max-width:60ch;margin:.8rem 0 0}
+h2{font-size:1.35rem;margin:3rem 0 1rem}
+.feat{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.4rem 0 0;padding:0;list-style:none}
+.feat li{border:1px solid var(--line);border-radius:999px;padding:.2rem .8rem;font-size:.85rem;color:var(--mute)}
+.dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1.3rem;display:flex;flex-direction:column;gap:.9rem;min-width:0}
+.card h3{font-size:1.2rem}
+.card dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:.25rem 1rem;font-size:.92rem}
+.card dt{color:var(--mute)}.card dd{margin:0;min-width:0;overflow-wrap:anywhere}
+.btn{display:inline-block;text-align:center;text-decoration:none;font-weight:600;border-radius:10px;padding:.75rem 1rem;background:var(--acc);color:var(--accink);margin-top:auto}
+.btn[aria-disabled="true"]{background:transparent;color:var(--mute);border:1px dashed var(--line);cursor:not-allowed}
+.btn:focus-visible,a:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+ol{padding-left:1.3rem;margin:0}ol li{margin:.6rem 0}ol li::marker{color:var(--acc);font-weight:600}
+code{background:var(--code);border-radius:5px;padding:.1rem .4rem;font-size:.9em}
+.note{border-left:3px solid var(--acc);padding:.2rem 0 .2rem 1rem;color:var(--mute);margin:1.5rem 0 0}
+a{color:var(--acc)}
+footer{margin-top:3rem;padding-top:1.2rem;border-top:1px solid var(--line);color:var(--mute);font-size:.9rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem}
+</style>
+
+<main>
+  <h1>Ita<span>Link</span></h1>
+  <p class="lead">Dashboard web per gateway radioamatoriali SvxLink. Stato in tempo reale di Reflector, FRN ed EchoLink e configurazione completa dal browser, senza toccare i file da terminale.</p>
+  <ul class="feat">
+    <li>Reflector · FRN · EchoLink</li>
+    <li>Un solo modulo attivo alla volta</li>
+    <li>Wi-Fi, audio, SA818, ventola</li>
+    <li>Tailscale, backup, annunci audio</li>
+  </ul>
+
+  <h2>Scarica l'immagine pronta</h2>
+  <div class="dl">
+    <section class="card">
+      <h3>Orange Pi</h3>
+      <dl>
+        <dt>Sistema</dt><dd>Armbian · SvxLink 1.9</dd>
+        <dt>Scheda</dt><dd>Orange Pi (armhf)</dd>
+        <dt>Formato</dt><dd><code>.img.xz</code></dd>
+      </dl>
+      <a class="btn" id="dl-orange" href="#" aria-disabled="true">Link in arrivo</a>
+    </section>
+    <section class="card">
+      <h3>Raspberry Pi</h3>
+      <dl>
+        <dt>Sistema</dt><dd>Raspberry Pi OS Lite 64 bit · SvxLink 25.05</dd>
+        <dt>Scheda</dt><dd>Raspberry Pi 3 e successivi</dd>
+        <dt>Formato</dt><dd><code>.img.xz</code></dd>
+      </dl>
+      <a class="btn" id="dl-raspberry" href="#" aria-disabled="true">Link in arrivo</a>
+    </section>
+  </div>
+
+  <h2>Come si installa</h2>
+  <ol>
+    <li>Scarica l'immagine della tua scheda, qui sopra.</li>
+    <li>Scrivila su una scheda microSD con <b>Raspberry Pi Imager</b> (voce "Usa personalizzata") oppure con <b>balenaEtcher</b>. Non serve decomprimere il file <code>.xz</code>.</li>
+    <li>Inserisci la scheda, collega la rete e l'alimentazione, aspetta un paio di minuti.</li>
+    <li>Dal browser apri <code>http://indirizzo-del-gateway/Italink/</code>. L'indirizzo lo trovi nell'elenco dispositivi del tuo router.</li>
+    <li>Al primo accesso scegli la password della dashboard.</li>
+    <li>In <b>SvxLink → Modulo</b> scegli il modulo da usare, poi inserisci i tuoi dati (nominativo, server) nella pagina di configurazione.</li>
+  </ol>
+  <p class="note">Le immagini non contengono password, reti Wi-Fi né nominativi: vanno inseriti da chi le usa. Cambia le credenziali del sistema al primo avvio.</p>
+
+  <footer>
+    <span>by Salvo IU3XKB</span>
+    <a id="gh" href="#" hidden>Codice su GitHub</a>
+  </footer>
+</main>
+
+<script>
+/* Quando hai i link, inseriscili qui tra gli apici: i pulsanti si attivano da soli. */
+var LINKS = { orange: '', raspberry: '', github: '' };
+function wire(id, url, label) {
+  var a = document.getElementById(id);
+  if (!a || !url) return;
+  a.href = url; a.target = '_blank'; a.rel = 'noopener';
+  a.removeAttribute('aria-disabled'); if (label) a.textContent = label;
+}
+wire('dl-orange', LINKS.orange, 'Scarica per Orange Pi');
+wire('dl-raspberry', LINKS.raspberry, 'Scarica per Raspberry Pi');
+if (LINKS.github) { var g = document.getElementById('gh'); g.hidden = false; wire('gh', LINKS.github); }
+</script>
