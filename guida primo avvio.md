@@ -1,4 +1,4 @@
-## 3. Primo avvio
+## 1. Primo avvio
 
 1. Inserisci la microSD nel Raspberry o nell'Orange Pi.
 2. Collega il **cavo di rete** al router.
@@ -9,7 +9,7 @@ Il primo avvio è più lento dei successivi.
 
 ---
 
-## 4. Trova l'indirizzo del gateway
+## 2. Trova l'indirizzo del gateway
 
 Il modo più semplice: apri la pagina del tuo **router** (di solito `192.168.1.1`) e cerca nell'elenco dei dispositivi collegati quello chiamato **italink**, **raspberrypi** o **orangepi**. Annota l'indirizzo, per esempio `192.168.1.50`.
 
@@ -23,7 +23,7 @@ http://italink.local/Italink/
 
 ---
 
-## 5. Apri la dashboard
+## 3. Apri la dashboard
 
 Dal browser apri:
 
@@ -38,7 +38,7 @@ Per esempio `http://192.168.1.50/
 
 ---
 
-## 6. Configura il tuo gateway
+## 4. Configura il tuo gateway
 
 Tutto si fa dal menu in alto a sinistra (le tre lineette).
 
@@ -57,14 +57,14 @@ Prima di applicare vedi sempre l'anteprima delle righe che cambiano.
 
 ---
 
-## 7. Metti al sicuro il gateway
+## 5. Metti al sicuro il gateway
 
 L'immagine è uguale per tutti: **cambia le password**.
 
 1. Quella della dashboard l'hai già scelta al primo accesso. Se vuoi cambiarla, vai in **… → Password**.
 
 
-## 8. Se qualcosa non va
+## 6. Se qualcosa non va
 
 | Problema | Cosa fare |
 |---|---|
