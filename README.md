@@ -52,7 +52,7 @@ La configurazione guidata riconosce da sola la scheda e propone solo i profili a
 ## 2. Scaricare e scrivere l'immagine
 
 1. Scarica l'immagine per la tua scheda:
-   - **Orange Pi Zero**: <!-- DA COMPLETARE: link immagine Orange Pi --> `LINK_ORANGE`
+   - **Orange Pi Zero**: <!-- DA COMPLETARE: link immagine Orange Pi --> `[LINK_ORANGE](https://drive.google.com/file/d/1LWzVV4K0p_uXcjJ_D2Ni0NIp22qZJwxM/view?usp=sharing)`
    - **Raspberry Pi 3**: <!-- DA COMPLETARE: link immagine Raspberry --> `LINK_RASPBERRY`
 2. Scrivila sulla microSD con **[balenaEtcher](https://etcher.balena.io/)**, **[USBImager](https://bztsrc.gitlab.io/usbimager/)** o **Win32 Disk Imager**.
 3. Inserisci la microSD nella scheda, collega l'interfaccia radio e accendi.
